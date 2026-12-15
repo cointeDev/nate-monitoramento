@@ -12,7 +12,10 @@ export default function Login({ onLoginSuccess }) {
     setLoading(true);
 
     try {
-      const response = await fetch("http://localhost:3000/api/login", {
+      // Usa a variável de ambiente da Vercel (ou localhost como garantia no seu PC)
+      const apiUrl = import.meta.env.VITE_API_URL || "http://localhost:3000";
+
+      const response = await fetch(`${apiUrl}/api/login`, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ email, password }),
@@ -32,7 +35,7 @@ export default function Login({ onLoginSuccess }) {
     } finally {
       setLoading(false);
     }
-  }; // <-- Faltava esta chave fechando o handleSubmit!
+  };
 
   return (
     <div className="min-h-screen bg-[#F6F5F2] flex flex-col justify-center items-center p-4">
