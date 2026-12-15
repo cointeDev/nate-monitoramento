@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import logoNate from "../assets/002_LOGO_NATE_COLOR_CLARO.png";
 
 export default function Login({ onLoginSuccess }) {
   const [email, setEmail] = useState("");
@@ -42,12 +43,8 @@ export default function Login({ onLoginSuccess }) {
       <div className="w-full max-w-[410px] bg-white border border-[#E3E5E7] rounded-[18px] shadow-[0_6px_24px_rgba(25,54,83,0.08)] overflow-hidden">
         {/* Cabeçalho com a identidade NATE */}
         <div className="bg-[#193653] text-white px-7 py-8 text-center">
-          <div className="relative w-12 h-12 border-[3px] border-white rounded-[14px] grid place-items-center font-extrabold text-2xl text-white mx-auto mb-3">
-            N
-            <span className="absolute -right-[5px] -top-[5px] w-[12px] h-[12px] bg-[#C84B4B] rounded-full border-2 border-[#193653]" />
-          </div>
-          <h1 className="text-2xl font-extrabold tracking-wider m-0">NATE</h1>
-          <p className="text-[11px] opacity-80 tracking-widest uppercase mt-1 mb-0">
+          <img src={logoNate} alt="Logo NATE" className="w-50 h-50 mx-auto" />
+          <p className="text-[11px] opacity-80 tracking-widest uppercase mb-0">
             Gestão e Monitoramento
           </p>
         </div>
@@ -112,10 +109,6 @@ export default function Login({ onLoginSuccess }) {
           >
             {loading ? "Autenticando..." : "Entrar no painel"}
           </button>
-
-          <div className="text-center text-[11px] text-[#657582] bg-[#f8f9fa] p-2.5 rounded-lg border border-[#E3E5E7]">
-            Teste rápido: <b>admin@nate.edu.br</b> | Senha: <b>123456</b>
-          </div>
         </form>
       </div>
 
