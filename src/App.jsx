@@ -4,6 +4,7 @@ import Sidebar from "./components/layout/Sidebar";
 import Topbar from "./components/layout/Topbar";
 import MonitoramentoView from "./components/MonitoramentoView";
 import PlaceholderView from "./components/PlaceholderView";
+import ComunidadeView from "./components/ComunidadeView";
 import Login from "./components/Login";
 
 export default function App() {
@@ -51,6 +52,8 @@ export default function App() {
 
         {activeSection === "monitoramento" ? (
           <MonitoramentoView onNavigate={setActiveSection} />
+        ) : activeSection === "comunidade" ? (
+          <ComunidadeView user={user} />
         ) : (
           <PlaceholderView data={PLACEHOLDER_SECTIONS[activeSection]} />
         )}

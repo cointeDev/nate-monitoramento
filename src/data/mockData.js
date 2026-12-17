@@ -110,3 +110,169 @@ export const PLACEHOLDER_SECTIONS = {
     content: "Área para organizar e consultar recursos educacionais.",
   },
 };
+
+// --- DADOS DA COMUNIDADE (FÓRUM) ---
+
+export const COMMUNITY_CATEGORIES = [
+  "Todas",
+  "Dúvidas",
+  "Boas práticas",
+  "Avisos",
+  "Ferramentas digitais",
+];
+
+export const COMMUNITY_ADMINS = [
+  {
+    id: "adm-1",
+    name: "Ana Carolina Mendes",
+    role: "Coordenadora Geral NATE",
+    unit: "SEEC / Sede",
+    email: "ana.mendes@nate.edu.br",
+    initials: "AC",
+    color: "bg-[#193653]",
+    badge: "Administrador",
+    bio: "Apoio pedagógico, diretrizes da rede NATE e monitoramento de metas.",
+  },
+  {
+    id: "adm-2",
+    name: "Ricardo Alves",
+    role: "Gestor de Tecnologias",
+    unit: "NATE Central",
+    email: "ricardo.alves@nate.edu.br",
+    initials: "RA",
+    color: "bg-[#C84B4B]",
+    badge: "Administrador",
+    bio: "Suporte técnico, plataformas digitais e formação continuada.",
+  },
+  {
+    id: "adm-3",
+    name: "Fernanda Costa",
+    role: "Articuladora Pedagógica",
+    unit: "SEEC / Rede",
+    email: "fernanda.costa@nate.edu.br",
+    initials: "FC",
+    color: "bg-[#27845D]",
+    badge: "Administrador",
+    bio: "Compartilhamento de práticas exitosas e oficinas entre DIRECs.",
+  },
+];
+
+export const COMMUNITY_SERVIDORES = [
+  {
+    id: "srv-1",
+    name: "João Pedro Lima",
+    role: "Servidor",
+    unit: "DIREC 01",
+    email: "joao.lima@nate.edu.br",
+    initials: "JP",
+    color: "bg-[#3c7898]",
+  },
+  {
+    id: "srv-2",
+    name: "Mariana Souza",
+    role: "Servidora",
+    unit: "DIREC 02",
+    email: "mariana.souza@nate.edu.br",
+    initials: "MS",
+    color: "bg-[#4D83B5]",
+  },
+  {
+    id: "srv-3",
+    name: "Carlos Eduardo",
+    role: "Servidor",
+    unit: "DIREC 03",
+    email: "carlos.edu@nate.edu.br",
+    initials: "CE",
+    color: "bg-[#27845D]",
+  },
+  {
+    id: "srv-4",
+    name: "Beatriz Ferreira",
+    role: "Servidora",
+    unit: "DIREC 04",
+    email: "beatriz.f@nate.edu.br",
+    initials: "BF",
+    color: "bg-[#b77926]",
+  },
+  {
+    id: "srv-5",
+    name: "Lucas Martins",
+    role: "Servidor",
+    unit: "DIREC 05",
+    email: "lucas.m@nate.edu.br",
+    initials: "LM",
+    color: "bg-[#D97768]",
+  },
+  {
+    id: "srv-6",
+    name: "Patrícia Gomes",
+    role: "Servidora",
+    unit: "DIREC 08",
+    email: "patricia.g@nate.edu.br",
+    initials: "PG",
+    color: "bg-[#5a6d7c]",
+  },
+];
+
+export const INITIAL_FORUM_POSTS = [
+  {
+    id: 1,
+    authorId: "adm-1",
+    title: "Orientações para o fechamento do 2º semestre 2026",
+    content:
+      "Pessoal, lembrem-se de anexar as evidências das oficinas realizadas até o dia 22 de dezembro para que possamos consolidar o relatório anual da rede.",
+    category: "Avisos",
+    createdAt: "16 dez. 2026 · 09:30",
+    replies: [
+      {
+        id: 101,
+        authorId: "srv-1",
+        content: "Perfeito, Ana! Na DIREC 01 já subimos 90% das evidências.",
+        createdAt: "16 dez. 2026 · 10:15",
+      },
+      {
+        id: 102,
+        authorId: "adm-3",
+        content:
+          "Qualquer dúvida na formatação dos anexos, podem me chamar por aqui.",
+        createdAt: "16 dez. 2026 · 11:02",
+      },
+    ],
+  },
+  {
+    id: 2,
+    authorId: "srv-4",
+    title: "Modelo de oficina de ferramentas digitais para professores",
+    content:
+      "Compartilho que na DIREC 04 fizemos uma oficina prática de 2 horas usando formulários interativos e deu muito engajamento! Se alguém quiser o roteiro, posso detalhar nos comentários.",
+    category: "Boas práticas",
+    createdAt: "15 dez. 2026 · 14:20",
+    replies: [
+      {
+        id: 201,
+        authorId: "srv-2",
+        content:
+          "Que legal, Beatriz! Tenho interesse no roteiro para aplicar na DIREC 02.",
+        createdAt: "15 dez. 2026 · 15:40",
+      },
+    ],
+  },
+  {
+    id: 3,
+    authorId: "srv-5",
+    title: "Dúvida sobre registro de atividades em andamento",
+    content:
+      "Quando uma formação acontece em dois encontros (um em dezembro e outro em janeiro), devemos registrar como uma única atividade ou duas separadas?",
+    category: "Dúvidas",
+    createdAt: "14 dez. 2026 · 16:05",
+    replies: [
+      {
+        id: 301,
+        authorId: "adm-2",
+        content:
+          "Olá, Lucas! Registre como uma única atividade com status 'Em andamento' e vá adicionando as evidências de cada encontro.",
+        createdAt: "14 dez. 2026 · 16:48",
+      },
+    ],
+  },
+];
